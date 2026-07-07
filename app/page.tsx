@@ -110,7 +110,7 @@ export default function Home() {
     <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col px-5 pb-20 pt-12 font-sans text-[#1d1d1f] sm:px-8 sm:pt-16">
       <header className="mb-12 sm:mb-16">
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-          가계부
+          나의 추억의 용돈기입장
         </h1>
         <p className="mt-3 text-base text-[#86868b] sm:text-[15px]">
           오늘의 지출을 기록하세요
